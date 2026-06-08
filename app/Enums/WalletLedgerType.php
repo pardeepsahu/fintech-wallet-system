@@ -1,0 +1,12 @@
+<?php
+namespace App\Enums;
+
+enum WalletLedgerType:string
+{
+    case WALLET_TOPUP = 'WALLET_TOPUP';
+    case ORDER_PAYMENT = 'ORDER_PAYMENT';
+    case WITHDRAWAL_REQUEST = 'WITHDRAWAL_REQUEST';
+    case WITHDRAWAL_PROCESSED = 'WITHDRAWAL_PROCESSED';
+    case WITHDRAWAL_REVERSED = 'WITHDRAWAL_REVERSED';
+    case REFUND = 'REFUND';
+}
